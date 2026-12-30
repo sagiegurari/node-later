@@ -19,6 +19,8 @@ You have multiple node.js APIs to run a function later, for example process.next
 Each of those will invoke the provided function at a different time.<br>
 This library enables to extract the "best" API which enables to run a provided function **as soon as possible** based on the currently node.js runtime version.
 
+Node.js `^20.19.0 || ^22.13.0 || >=24` is supported. This is a Node.js-only library, not a browser library.
+
 <a name="usage"></a>
 ## Usage
 
@@ -60,6 +62,7 @@ See [contributing guide](.github/CONTRIBUTING.md)
 
 | Date        | Version | Description |
 | ----------- | ------- | ----------- |
+| 2026-12-30  | v3.0.0  | Modernize dependencies and CI; drop support for Node.js versions outside `^20.19.0 \|\| ^22.13.0 \|\| >=24` |
 | 2020-05-11  | v2.0.0  | Migrate to github actions and upgrade minimal node version |
 | 2019-12-16  | v1.0.16 | Maintenance |
 | 2017-04-28  | v1.0.0  | Offical release |
