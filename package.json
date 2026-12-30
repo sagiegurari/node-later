@@ -52,7 +52,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "chai": "^4.5.0",
+    "chai": "^6.3.0",
     "eslint": "^10.17.0",
     "js-beautify": "^2.0.3",
     "jsdoc-to-markdown": "^9.1.3",
