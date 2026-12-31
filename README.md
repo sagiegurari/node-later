@@ -19,7 +19,7 @@ You have multiple node.js APIs to run a function later, for example process.next
 Each of those will invoke the provided function at a different time.<br>
 This library enables to extract the "best" API which enables to run a provided function **as soon as possible** based on the currently node.js runtime version.
 
-Node.js `^20.19.0 || ^22.13.0 || >=24` is supported. This is a Node.js-only library, not a browser library.
+Node.js >=22 is supported. This is a Node.js-only library, not a browser library.
 
 <a name="usage"></a>
 ## Usage
